@@ -1,0 +1,31 @@
+=====================================
+  FLEURY SCRAPER - INSTRUCOES
+=====================================
+
+VOCE TEM DUAS OPCOES:
+
+OPCAO 1: AUTOMATICO (RECOMENDADO)
+=================================
+1. Abra um TERMINAL na sua maquina
+2. Cole este comando:
+
+   git clone https://github.com/Julia-carvalho96/fleury-scraper.git
+   cd fleury-scraper
+   pip install selenium webdriver-manager pandas
+
+3. Abra PYCHARM
+4. Clique: File > Open
+5. Selecione a pasta "fleury-scraper"
+6. Abra o arquivo: fleury_scraper_selenium.py
+7. Mude a linha "MAX_PAGES = 5" para "MAX_PAGES = 346"
+8. Pressione: Shift + F10 para rodar
+
+PRONTO! O script rodara automaticamente e vai extrair todos os 346 exames!
+
+Tempo: ~2-4 horas
+Resultado: arquivo "fleury_exames_sinonimos.csv" com todos os dados
+
+=====================================
+Qualquer duvida, abra uma issue no GitHub:
+https://github.com/Julia-carvalho96/fleury-scraper
+=====================================

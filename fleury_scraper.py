@@ -11,7 +11,7 @@ HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
 }
 DELAY = 0.3  # segundos entre requisicoes
-MAX_PAGES = 346
+MAX_PAGES = 5
 ITENS_PER_PAGE = 10
 
 # FUNCAO PARA SCRAPING
